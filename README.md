@@ -1,6 +1,8 @@
 # Logica-Na-Pratica-08
 
-🖥️ Sobre o Projeto Neste projeto abordamos a implementação prática de automação industrial, estruturação de código, tratamento de intertravamentos, POUs (Program Organization Units) e validação de processos via simulação virtual em tempo real.
+Construímos juntos do zero a automação do acionamento em cascateamento de 4 motores, com sequência automática bem estruturada, lógica de comando e simulação direto na visualização do próprio CODESYS.
+
+Durante a aula, criamos Function Blocks (FBs) para padronizar a lógica e mostrar na prática como o uso de blocos de função traz ganho de tempo, muito mais praticidade e menos poluição visual no programa principal — algo que faz toda a diferença tanto em bancada quanto em campo.
 
 🎥 Assista à aula completa no YouTube:(https://youtu.be/LmNqgQNlhs0)
 
